@@ -1,0 +1,19 @@
+Q2
+
+2) In programming, what is the part of the code that stores multiple values in an ordered list called?
+1. Integer
+2. Loop
+3. Array
+4. Boolean
+
+Answer: Array
+-------------------------------------------------------------------------------
+ You open Google Chrome -> type google.com -> press Enter -> the website loads.
+1) Identify:
+- Client: Google Chrome.
+- Server: google.com server.
+- End-user: the person opening the website and pressed Enter.
+
+2) Mention:
+- HTTP method: GET
+- Status code: 200 OK
